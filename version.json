@@ -1,9 +1,9 @@
 {
-  "version": "0.1.10",
-  "versionCode": 10016,
+  "version": "0.1.11",
+  "versionCode": 10017,
   "minimumSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "New Investments dashboard, month-by-month crypto income tracking, closing a chit month at a different amount, and fixes for policy payments, renewals, statuses and reminders.",
-  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.10-build.10016/app-release.apk",
-  "sha256": "1bb1532cf5986354a1c66e09ce9797a3114f86d02a9c5a768be656ce08669a37"
+  "releaseNotes": "Includes the latest Investments area cards, crypto end-return estimates in forms and saved positions, and corrected dashboard and net-worth calculations.",
+  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.11-build.10017/app-release.apk",
+  "sha256": "ff644723ddc9b921d4592cc7341911010bcbee113be21142c1dd79a1a96d1299"
 }
