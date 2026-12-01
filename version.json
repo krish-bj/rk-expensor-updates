@@ -1,9 +1,9 @@
 {
-  "version": "0.1.11",
-  "versionCode": 10017,
+  "version": "0.1.12",
+  "versionCode": 10018,
   "minimumSupportedVersionCode": 1,
   "mandatory": false,
   "releaseNotes": "Includes the latest Investments area cards, crypto end-return estimates in forms and saved positions, and corrected dashboard and net-worth calculations.",
-  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.11-build.10017/app-release.apk",
-  "sha256": "ff644723ddc9b921d4592cc7341911010bcbee113be21142c1dd79a1a96d1299"
+  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.12-build.10018/app-release.apk",
+  "sha256": "1c9be5fbb0eb0d40770f9ee41ed8ffbb737155345032c8eb5889b027df82f5ad"
 }
