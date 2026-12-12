@@ -1,9 +1,9 @@
 {
-  "version": "0.1.13",
-  "versionCode": 10021,
+  "version": "0.1.14",
+  "versionCode": 10022,
   "minimumSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Includes the latest Investments area cards, crypto end-return estimates in forms and saved positions, and corrected dashboard and net-worth calculations.",
-  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.13-build.10021/app-release.apk",
-  "sha256": "356ca31815b5d7ab957323d653e7fee0241218fdc7044b72c8b8bee097b5f60e"
+  "releaseNotes": "Redesigned balance analytics and chit fund dashboards; added monthly credit card bills and exact bill payments; improved one-time Planner occurrences, category loading, and password vault access.",
+  "downloadUrl": "https://github.com/krish-bj/rk-expensor-updates/releases/download/v0.1.14-build.10022/app-release.apk",
+  "sha256": "e5491fe2c208e9e0c6d4fa39ce9aec5da128fd841844b2737b0c7753fe098153"
 }
